@@ -10,7 +10,12 @@ const compat = new FlatCompat({
 });
 
 const eslintConfig = [
+  { ignores: [".next/**", "node_modules/**", "next-env.d.ts"] },
   ...compat.extends("next/core-web-vitals", "next/typescript"),
+  {
+    // Each language is a static page; plain anchors avoid shipping the client router.
+    rules: { "@next/next/no-html-link-for-pages": "off" },
+  },
 ];
 
 export default eslintConfig;
