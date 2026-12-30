@@ -71,6 +71,10 @@ const pt: Content = {
           heading: "Medindo a latência",
           body: "Parte dos bancos de dados fica em outros países. Uso métricas no Grafana para investigar a latência entre a API e esses bancos.",
         },
+        {
+          heading: "Onde está hoje",
+          body: "Tudo o que está descrito aqui está em produção, inclusive o serviço de autenticação e a API de compras. A migração dos demais sistemas legados continua em andamento.",
+        },
       ],
       stack: [
         "Java 21",
@@ -160,7 +164,9 @@ const pt: Content = {
     {
       id: "receipts",
       title: "Leitura automática de canhotos de entrega",
-      org: "Sociedade Extrativa Dolomia",
+      org: "Lumen, para Sociedade Extrativa Dolomia",
+      period: "desde 2025",
+      current: true,
       summary:
         "Um serviço que lê canhotos digitalizados, extrai o número da nota fiscal, renomeia e organiza os arquivos. O serviço de OCR falhava muito, então troquei por um modelo de IA (Claude), que custa menos de 1 centavo por requisição.",
       stack: ["Java", "Spring Boot", "API do Claude", "Healthchecks"],
@@ -240,7 +246,7 @@ const pt: Content = {
   education: [{ label: "2018 – 2021", text: "Bacharelado em Ciência da Computação, Anhanguera" }],
   languages: [
     { label: "Português", text: "Nativo" },
-    { label: "Inglês", text: "Intermediário avançado (B2)" },
+    { label: "Inglês", text: "Fluente" },
   ],
   contact: {
     location: { label: "Base", text: "Jacareí, SP (UTC−3)" },

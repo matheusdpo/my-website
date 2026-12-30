@@ -71,6 +71,10 @@ const en: Content = {
           heading: "Measuring latency",
           body: "Some of the databases are in other countries. I use Grafana metrics to investigate the latency between the API and those databases.",
         },
+        {
+          heading: "Where it stands",
+          body: "Everything described here is in production, including the authentication service and the purchase approval API. The migration of the remaining legacy systems is still in progress.",
+        },
       ],
       stack: [
         "Java 21",
@@ -159,7 +163,9 @@ const en: Content = {
     {
       id: "receipts",
       title: "Automatic reading of delivery receipts",
-      org: "Sociedade Extrativa Dolomia",
+      org: "Lumen, for Sociedade Extrativa Dolomia",
+      period: "since 2025",
+      current: true,
       summary:
         "A service that reads scanned delivery receipts, extracts the invoice number, then renames and files each document. An OCR service was failing too often, so I replaced it with an AI model (Claude) that costs less than one cent per request.",
       stack: ["Java", "Spring Boot", "Claude API", "Healthchecks"],
@@ -239,7 +245,7 @@ const en: Content = {
   education: [{ label: "2018 – 2021", text: "B.Sc. in Computer Science, Anhanguera" }],
   languages: [
     { label: "Portuguese", text: "Native" },
-    { label: "English", text: "Upper intermediate (B2)" },
+    { label: "English", text: "Fluent" },
   ],
   contact: {
     location: { label: "Based in", text: "Jacareí, São Paulo, Brazil (UTC−3)" },
